@@ -12,8 +12,37 @@ struct TextDataType {
   1: optional string defaultValue
 }
 
+struct RichTextDataType {
+  1: optional string defaultValue
+}
+
+struct NumberDataType {
+  1: optional double defaultValue
+  2: optional double min
+  3: optional double max
+}
+
+struct EnumOption {
+  1: required string value
+  2: optional string label
+}
+
+struct EnumDataType {
+  1: required list<EnumOption> options
+  /* should match the value of one of the options */
+  2: optional string defaultValue
+}
+
+struct BooleanDataType {
+  1: optional bool defaultValue
+}
+
 union DataType {
   1: TextDataType text
+  2: RichTextDataType richText
+  3: NumberDataType number
+  4: EnumDataType enumeration
+  5: BooleanDataType boolean
 }
 
 struct CustomDataDefinition {
