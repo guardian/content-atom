@@ -189,6 +189,6 @@ struct MediaAtom {
   /** determines what assets can be included in the atom **/
   23: optional Platform platform
 
-  /** supplemental info to be shown separately from trailText in (optional) Composer page **/
-  24: optional string extraDetails
+  /** additional credits be shown separately in (optional) Composer page **/
+  24: optional string credits
 }
