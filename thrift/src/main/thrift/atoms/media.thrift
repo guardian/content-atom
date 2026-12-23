@@ -188,4 +188,7 @@ struct MediaAtom {
 
   /** determines what assets can be included in the atom **/
   23: optional Platform platform
+
+  /** additional credits be shown separately in (optional) Composer page **/
+  24: optional string credits
 }
