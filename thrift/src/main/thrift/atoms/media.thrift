@@ -131,6 +131,11 @@ struct Metadata {
   11: optional IconikData iconik
 }
 
+struct RelatedContent {
+  1: required string url
+  2: optional string title
+}
+
 struct MediaAtom {
   2: required list<Asset> assets
   3: optional Version activeVersion
@@ -191,4 +196,7 @@ struct MediaAtom {
 
   /** additional credits be shown separately in (optional) Composer page **/
   24: optional string credits
+
+  /** links to related content to be shown alongside the media atom **/
+  25: optional list<RelatedContent> relatedContent
 }
