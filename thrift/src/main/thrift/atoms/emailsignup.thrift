@@ -10,7 +10,7 @@ struct EmailSignUpAtom {
   1: required string emailListName
 
   // Main text to be displayed to user asking for sign up action,
-  // e.g. "Sign up to get emials for this series, Guns and lies in America"
+  // e.g. "Sign up to get emails for this series, Guns and lies in America"
   2: required string formTitle
 
   // Additional text describing what will happen on sign up,
