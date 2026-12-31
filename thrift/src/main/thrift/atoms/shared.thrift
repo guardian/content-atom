@@ -2,7 +2,7 @@ namespace java  com.gu.contentatom.thrift
 #@namespace scala com.gu.contentatom.thrift
 #@namespace typescript _at_guardian.content_atom_model
 
-/** date times are reprsented as i64 - epoch millis */
+/** date times are represented as i64 - epoch millis */
 typedef i64 DateTime
 
 typedef string OpaqueJson
@@ -15,7 +15,7 @@ struct User {
 
 struct ChangeRecord {
 
-  /** when the change occured */
+  /** when the change occurred */
   1: required DateTime date
 
   /** the user that performed the change */
@@ -44,7 +44,7 @@ struct Section {
   */
   3: optional string pathPrefix
 
-  /** The url slug used when refering to the section */
+  /** The url slug used when referring to the section */
   4: optional string slug
 
 }
@@ -80,7 +80,7 @@ struct Tag {
 }
 
 /**
-* Represents where the contant appears in the newspaper
+* Represents where the content appears in the newspaper
 *
 * The book is the physical printed thing (G1, G2 etc), the bookSection is the subsection of the
 * book (news, business, obituries etc.) and the publication is the physical publication(The Guardian, The Observer).
@@ -92,7 +92,7 @@ struct Newspaper {
   /** The book tag represents the physical printed thing (G1, G2 etc) the content appeared in */
   1: required Tag book
 
-  /** bookSection represents the subsection of the book (news, business, obituries etc.) he content appeared in*/
+  /** bookSection represents the subsection of the book (news, business, obituries etc.) the content appeared in*/
   2: required Tag bookSection
 
   /** publication represents the physical publication the content has been printed in */

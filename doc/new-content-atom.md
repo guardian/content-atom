@@ -5,17 +5,17 @@ type for your application, and making it available to other tools for
 embedding.
 
 The pre-requisite is that you must have decided (and probably
-implemented) the internal model your application's data type.
+implemented) the internal model of your application's data type.
 
 You should then create a Thrift model which describes your project's
-commitment to an specific structure whenever its content is
-distributed externally for consumption by other tool (e.g. for reading
+commitment to a specific structure whenever its content is
+distributed externally for consumption by other tools (e.g. for reading
 by Porter and indexing into CAPI).
 
 ## Creating your model
 
 Begin by creating a new directory within
-`thrift/atoms/<content-atom-type>` and create you Thrift model here
+`thrift/atoms/<content-atom-type>` and create your Thrift model here
 using Thrift's [IDL](https://thrift.apache.org/docs/idl). Naturally
 you can use the other content atom types as a starting point here.
 
@@ -69,7 +69,7 @@ SonaType's page about
 ### Performing the release
 
 After all that is in place, you should then be able to just type `sbt
-release` from the commmand line (or just `release` from sbt within the
+release` from the command line (or just `release` from sbt within the
 root project).
 
 This will prompt you to bump the version number and it will tag the
